@@ -1,0 +1,4 @@
+body{font-family: "Hiragino Kaku Gothic ProN", "メイリオ", sans-serif; background:#e8f0ff; padding:2rem;}
+.container{max-width:540px; margin:0 auto; background:white; padding:1.2rem; border-radius:10px; text-align:center;}
+#weather{font-size:1.2rem; margin:1rem 0;}
+button{padding:0.5rem 1rem; border-radius:6px; border:0; cursor:pointer;}
